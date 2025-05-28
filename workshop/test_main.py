@@ -8,10 +8,10 @@ def test_drop_notes_column_dropped():
     df = pd.DataFrame({'A': [1, 2, 3], 'B': [4, 5, 6], 'notes': ['note1', 'note2', 'note3']})
 
     # Call the drop_notes function
-    main.drop_notes(df)
+    result = main.drop_notes(df)
     
     # Assert that 'notes' column is dropped
-    columns = df.columns.to_list()
+    columns = result.columns.to_list()
     assert columns == ['A', 'B']
     
     
